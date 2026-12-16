@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [El Corte Inglés Product API](#el-corte-inglés-product-api) | `/v2/elcorteingles/product` | 3 | El Corte Inglés Product API. Fetch a full product page from elcorteingles.es by URL or product id. Returns pricing, stock, images and identifiers via browser rendering. |
-| [El Corte Inglés Search API](#el-corte-inglés-search-api) | `/v2/elcorteingles/search` | 3 | El Corte Inglés Search API. Search product listings on elcorteingles.es by keyword or URL. Returns prices, brands, images and pagination via webunlocker. |
+| [El Corte Inglés Product API](#el-corte-inglés-product-api) | `/v2/elcorteingles/product` | 300 | El Corte Inglés Product API. Fetch a full product page from elcorteingles.es by URL or product id. Returns pricing, stock, images and identifiers via browser rendering. |
+| [El Corte Inglés Search API](#el-corte-inglés-search-api) | `/v2/elcorteingles/search` | 300 | El Corte Inglés Search API. Search product listings on elcorteingles.es by keyword or URL. Returns prices, brands, images and pagination via webunlocker. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 El Corte Inglés Product API. Fetch a full product page from elcorteingles.es by URL or product id. Returns pricing, stock, images and identifiers via browser rendering.
 
-`GET | POST https://api.piloterr.com/v2/elcorteingles/product` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/elcorteingles/product` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -162,7 +162,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 El Corte Inglés Search API. Search product listings on elcorteingles.es by keyword or URL. Returns prices, brands, images and pagination via webunlocker.
 
-`GET | POST https://api.piloterr.com/v2/elcorteingles/search` · **3 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/elcorteingles/search` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -346,7 +346,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/elcorteingles/product` **3**, `/v2/elcorteingles/search` **3**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/elcorteingles/product` **300**, `/v2/elcorteingles/search` **300**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the El Corte Inglés API return?
 
