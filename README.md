@@ -8,15 +8,15 @@
 
 The **Piloterr El Corte Inglés Scraper API** lets you extract public data from El Corte Inglés as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **El Corte Inglés Product API** — El Corte Inglés Product API.
-- **El Corte Inglés Search API** — El Corte Inglés Search API.
+- **El Corte Inglés Product API** — El Corte Inglés product API: get a product page from El Corte Inglés Spain by URL or product id, with price, stock, brand, images and identifiers.
+- **El Corte Inglés Search API** — El Corte Inglés search API: search products on elcorteingles.es by keyword or URL, with titles, prices, brands, images and pagination.
 
 Use it for price monitoring, assortment tracking, competitor analysis, product research or catalog enrichment.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [El Corte Inglés Product API](#el-corte-inglés-product-api) | `/v2/elcorteingles/product` | 300 | El Corte Inglés Product API. Fetch a full product page from elcorteingles.es by URL or product id. Returns pricing, stock, images and identifiers via browser rendering. |
-| [El Corte Inglés Search API](#el-corte-inglés-search-api) | `/v2/elcorteingles/search` | 300 | El Corte Inglés Search API. Search product listings on elcorteingles.es by keyword or URL. Returns prices, brands, images and pagination via webunlocker. |
+| [El Corte Inglés Product API](#el-corte-inglés-product-api) | `/v2/elcorteingles/product` | 300 | El Corte Inglés product API |
+| [El Corte Inglés Search API](#el-corte-inglés-search-api) | `/v2/elcorteingles/search` | 300 | El Corte Inglés search API |
 
 ## Table of contents
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## El Corte Inglés Product API
 
-El Corte Inglés Product API. Fetch a full product page from elcorteingles.es by URL or product id. Returns pricing, stock, images and identifiers via browser rendering.
+El Corte Inglés product API: get a product page from El Corte Inglés Spain by URL or product id, with price, stock, brand, images and identifiers.
 
 `GET | POST https://api.piloterr.com/v2/elcorteingles/product` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -160,7 +160,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## El Corte Inglés Search API
 
-El Corte Inglés Search API. Search product listings on elcorteingles.es by keyword or URL. Returns prices, brands, images and pagination via webunlocker.
+El Corte Inglés search API: search products on elcorteingles.es by keyword or URL, with titles, prices, brands, images and pagination.
 
 `GET | POST https://api.piloterr.com/v2/elcorteingles/search` · **300 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
