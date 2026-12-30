@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php product.php
 
 $params = http_build_query([
-    'query' => 'A200910175',
+    'query' => 'https://www.elcorteingles.es/libros/A200910175-el-mundo-marino-nivel-3-tapa-blanda/',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/elcorteingles/product?' . $params);

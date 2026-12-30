@@ -14,7 +14,7 @@ public class ProductExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("A200910175");
+        String query = "query=" + enc("https://www.elcorteingles.es/libros/A200910175-el-mundo-marino-nivel-3-tapa-blanda/");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/elcorteingles/product?" + query))

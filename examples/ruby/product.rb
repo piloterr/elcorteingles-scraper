@@ -5,7 +5,7 @@ require "net/http"
 require "uri"
 
 uri = URI("https://api.piloterr.com/v2/elcorteingles/product")
-uri.query = URI.encode_www_form('query' => 'A200910175')
+uri.query = URI.encode_www_form('query' => 'https://www.elcorteingles.es/libros/A200910175-el-mundo-marino-nivel-3-tapa-blanda/')
 
 request = Net::HTTP::Get.new(uri)
 request["x-api-key"] = ENV.fetch("PILOTERR_API_KEY")

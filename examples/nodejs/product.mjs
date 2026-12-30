@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node product.mjs
 
 const params = new URLSearchParams({
-  "query": "A200910175",
+  "query": "https://www.elcorteingles.es/libros/A200910175-el-mundo-marino-nivel-3-tapa-blanda/",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/elcorteingles/product?${params}`, {
